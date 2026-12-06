@@ -16,7 +16,7 @@ description: "Notebook editor top-bar and side-rail tool names, dialogs, and sel
 
 ## Side rail
 
-| Tool | Opens a dialog or panel
+| Tool | Opens a dialog or panel |
 | Shapes | Yes — Shapes |
 | Lasso | Yes — Lasso options |
 | Fill | Yes — Fill options |
@@ -28,7 +28,7 @@ description: "Notebook editor top-bar and side-rail tool names, dialogs, and sel
 | Ruler | No — toggles the ruler |
 | Zoom | Yes — Zoom |
 | Text | Yes — Text |
-| Insert | Yes — Insert 
+| Insert | Yes — Insert |
 | More | Yes — More actions |
 
 ## Selected objects and lasso selections
