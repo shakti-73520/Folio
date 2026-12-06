@@ -13,36 +13,23 @@ description: "Notebook editor top-bar and side-rail tool names, dialogs, and sel
 | Eraser | Eraser options |
 | Undo | No |
 | Redo | No |
-| Previous page / page number / Next page | Page manager from the page number; Add page on the last page |
-| Canvas pins (infinite canvas) | Pins |
-| Retry save (only after an error) | No |
 
 ## Side rail
 
-| Tool | Opens a dialog or panel? |
-| --- | --- |
-| Template | Yes — Templates |
-| Layers | Yes — Layers |
+| Tool | Opens a dialog or panel
 | Shapes | Yes — Shapes |
 | Lasso | Yes — Lasso options |
 | Fill | Yes — Fill options |
 | Laser | Yes — Laser options |
 | Pressure | Yes — Pressure |
 | Gestures | Yes — Gestures |
-| Table | Yes — Table |
 | Stickers | Yes — Stickers |
 | Sticky | No — inserts a sticky note |
 | Ruler | No — toggles the ruler |
 | Zoom | Yes — Zoom |
-| Page layout | Yes — Page layout |
 | Text | Yes — Text |
-| Insert | Yes — Insert |
-| Page + | Yes — Add page |
-| Share | Yes — Share & export |
+| Insert | Yes — Insert 
 | More | Yes — More actions |
-| Paper (infinite canvas) | Yes — Paper |
-| Pins (infinite canvas) | Yes — Pins |
-| Pan (infinite canvas) | No — toggles Pan mode |
 
 ## Selected objects and lasso selections
 
