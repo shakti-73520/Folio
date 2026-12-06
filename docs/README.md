@@ -22,6 +22,7 @@ Folio is on [Google Play](https://play.google.com/store/apps/details?id=com.alli
 
 - [BOOX feature coverage](features/boox-feature-coverage.md)
 - [Canvas tools review](features/canvas-tools-review.md)
+- [Notebook editor tools](features/notebook-editor-tools.md): every editor toolbar tool, its dialog/settings and contextual actions
 - [Ruler and zoom window](features/ruler-and-zoom-window.md)
 - [Tables, stickers and sticky notes](features/tables-stickers-notes.md)
 - [Pages, page turning and PDF/EPUB import](features/pages-and-import.md): swipe to turn or add a page, the page manager, importing a book as a notebook
